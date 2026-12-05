@@ -1,3 +1,8 @@
+> **Mirror backup of [Nekomo-App/Zangetsu](https://github.com/Nekomo-App/Zangetsu)** — mirrored copy for archival; development happens on the original repo.
+> **Fork of [Spyou/Zangetsu](https://github.com/Spyou/Zangetsu)** — this backup mirrors a fork; development happens on the upstream repo.
+
+---
+
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF4D57,100:1a1a2e&height=220&section=header&text=Zangetsu&fontSize=75&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Track.%20Search.%20Sync.%20Organize.&descAlignY=58&descSize=20" />
@@ -288,4 +293,3 @@ Before installing, you can confirm and scan any APK or file from this repository
 - **[Malwarebytes](https://www.malwarebytes.com/mwb-download)** / **[Avast One](https://www.avast.com/free-antivirus-download)** &mdash; free on-device antivirus; scan the APK directly before installing.
 
 Official download pages: <https://nekomoapp.netlify.app> &middot; per-file SHA-256 + one-tap scan links on the [beta page](https://nekomoapp.netlify.app/beta#verify). Only install builds linked from this repository or the official site.
-
